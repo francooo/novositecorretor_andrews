@@ -31,4 +31,4 @@ Edite `client/src/data/site.ts`: WhatsApp, CRECI, cidade, domínio, e-mail, Inst
 
 ## Vercel
 
-O `vercel.json` já define o comando e a pasta. As prévias da Vercel aceitam dados incompletos; a produção exige todos.
+Por enquanto, o `vercel.json` publica com `pnpm build:preview`: aceita dados incompletos, marca os imóveis fictícios como demonstração e deixa o site fora do Google. Quando os dados reais estiverem preenchidos, troque o comando para `pnpm build`.
