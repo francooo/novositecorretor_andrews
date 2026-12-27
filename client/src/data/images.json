@@ -1,0 +1,32 @@
+{
+  "casa-arquitetura": {
+    "width": 1600,
+    "height": 900,
+    "widths": [
+      800,
+      1600
+    ]
+  },
+  "casa-patio": {
+    "width": 945,
+    "height": 622,
+    "widths": [
+      800,
+      945
+    ]
+  },
+  "interior-luxuoso": {
+    "width": 612,
+    "height": 408,
+    "widths": [
+      612
+    ]
+  },
+  "residencia-contemporanea": {
+    "width": 736,
+    "height": 828,
+    "widths": [
+      736
+    ]
+  }
+}

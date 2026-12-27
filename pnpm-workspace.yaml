@@ -1,0 +1,4 @@
+# Pasta fixa: neste computador, o pnpm trava ao procurar sozinho uma pasta no disco E:.
+storeDir: .pnpm-store
+allowBuilds:
+  sharp: false
