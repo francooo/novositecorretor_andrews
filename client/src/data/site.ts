@@ -15,7 +15,7 @@ export type SiteInfo = {
  */
 export const site: SiteInfo = {
   /** Com DDD, por exemplo "(11) 98888-7777". */
-  whatsapp: "",
+  whatsapp: "(51) 98122-0279",
   email: "",
   /** Só o nome do perfil, sem @. */
   instagram: "",
